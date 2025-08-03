@@ -1,0 +1,22 @@
+2025-08-03 11:22:06,525 - INFO - Starting Browser Session...
+2025-08-03 11:22:14,456 - INFO - Browser Launch Successfully.
+2025-08-03 11:22:15,194 - INFO - URL Open Successfully.
+2025-08-03 11:22:15,616 - INFO - Ticket Number Enter successfully.
+2025-08-03 11:22:15,804 - INFO - Ticket Class Regular - $500 selected.
+2025-08-03 11:22:15,844 - INFO - Registered User - 'Yes' selected.
+2025-08-03 11:22:15,895 - INFO - Valid Promo Code Enter successfully.
+2025-08-03 11:22:16,004 - INFO - Click on Book Now button successfully.
+2025-08-03 11:22:16,028 - INFO - Test Failed. Error Message Mismatch.
+2025-08-03 11:22:16,028 - INFO - Script Complete.
+2025-08-03 11:22:22,064 - INFO - End Browser Session...
+2025-08-03 11:29:18,394 - INFO - Starting Browser Session...
+2025-08-03 11:29:26,429 - INFO - Browser Launch Successfully.
+2025-08-03 11:29:27,154 - INFO - URL Open Successfully.
+2025-08-03 11:29:27,575 - INFO - Ticket Number Enter successfully.
+2025-08-03 11:29:27,643 - INFO - Ticket Class Regular - $500 selected.
+2025-08-03 11:29:27,686 - INFO - Registered User - 'Yes' selected.
+2025-08-03 11:29:27,771 - INFO - Valid Promo Code Enter successfully.
+2025-08-03 11:29:28,005 - INFO - Click on Book Now button successfully.
+2025-08-03 11:29:28,031 - INFO - Test Passed. Expected Final price match with Actual Final Price.
+2025-08-03 11:29:28,032 - INFO - Script Complete.
+2025-08-03 11:29:32,899 - INFO - End Browser Session...

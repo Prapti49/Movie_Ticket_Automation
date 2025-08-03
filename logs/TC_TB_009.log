@@ -1,0 +1,11 @@
+2025-08-03 12:12:46,609 - INFO - Starting Browser Session...
+2025-08-03 12:12:48,644 - INFO - Browser Launch Successfully.
+2025-08-03 12:12:48,938 - INFO - URL Open Successfully.
+2025-08-03 12:12:49,270 - INFO - Ticket Number Enter successfully.
+2025-08-03 12:12:49,454 - INFO - Ticket Class Platinum - $1000 selected.
+2025-08-03 12:12:49,515 - INFO - Registered User - 'Yes' selected.
+2025-08-03 12:12:49,650 - INFO - Valid Promo Code Enter successfully.
+2025-08-03 12:12:49,784 - INFO - Click on Book Now button successfully.
+2025-08-03 12:12:49,830 - INFO - Test Passed. Expected Final price match with Actual Final Price.
+2025-08-03 12:12:49,832 - INFO - Script Complete.
+2025-08-03 12:12:52,434 - INFO - End Browser Session...
